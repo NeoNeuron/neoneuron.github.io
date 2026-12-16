@@ -245,6 +245,9 @@ ninja.data = [{
           section: "近期动态",},{id: "news-我们的最新论文-anatomical-connectivity-reconstruction-of-biological-neuronal-networks-using-granger-causality-已被-neural-networks-接收为研究文章-tada",
           title: '我们的最新论文 Anatomical Connectivity Reconstruction of Biological Neuronal Networks Using Granger Causality 已被 Neural...',
           description: "",
+          section: "近期动态",},{id: "news-我们的论文-overcoming-the-curse-of-dimensionality-structural-connectivity-reconstruction-via-pairwise-information-flow-in-nonlinear-networks-已在-research-正式发表-tada-欢迎访问项目主页和-pdif-代码",
+          title: '我们的论文 Overcoming the Curse of Dimensionality: Structural Connectivity Reconstruction via Pairwise Information Flow...',
+          description: "",
           section: "近期动态",},{
         id: 'social-email',
         title: '发邮件',

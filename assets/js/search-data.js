@@ -245,6 +245,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-new-paper-anatomical-connectivity-reconstruction-of-biological-neuronal-networks-using-granger-causality-has-been-accepted-as-a-research-article-by-neural-networks-tada",
           title: 'Our new paper Anatomical Connectivity Reconstruction of Biological Neuronal Networks Using Granger Causality...',
           description: "",
+          section: "News",},{id: "news-our-paper-overcoming-the-curse-of-dimensionality-structural-connectivity-reconstruction-via-pairwise-information-flow-in-nonlinear-networks-is-now-published-in-research-tada-see-the-project-page-and-the-pdif-code",
+          title: 'Our paper Overcoming the Curse of Dimensionality: Structural Connectivity Reconstruction via Pairwise Information...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'Send an email',
