@@ -1,6 +1,27 @@
 ---
 ---
 
+@article{chen2026pdif,
+  title = {Overcoming the Curse of Dimensionality: Structural Connectivity Reconstruction via Pairwise Information Flow in Nonlinear Networks},
+  author = {Chen, Kai and Tian, Zhong-qi K. and Chen, Yifei and Luo, Shouwei and Li, Songting and Zhou, Douglas},
+  year = 2026,
+  month = dec,
+  journal = {Research},
+  abbr = {Research},
+  volume = {9},
+  pages = {1465},
+  doi = {10.34133/research.1465},
+  abstract = {The structural connectivity of a network governs its collective dynamics and information processing. Yet inferring this architecture from observed activity alone remains a fundamental open problem across complex systems, nonlinear dynamics, and network sciences, particularly for systems for which direct measurements are unavailable. Existing approaches each incur characteristic limitations: model-based methods require prior knowledge of the mechanistic form of the underlying dynamics, while model-free approaches often lack quantitative correspondence to network structural connectivity and suffer from the curse of dimensionality as the size and complexity of the system increases. Here, we show that pairwise time-delayed information flow can recover, without high-dimensional conditioning, structural connectivity in broad classes of simulated nonlinear networks, and validate this recovery against known ground truth. We introduce a pairwise delayed information flow (PDIF) as an information-theoretic framework and derive, to leading order under weak coupling, a theoretical quadratic relationship between PDIF and coupling strength, establishing a quantitative correspondence between information flow and network connectivity. We further show that indirect interaction contributions are suppressed at leading order, enabling accurate reconstruction solely from pairwise measurements. Combining binary state representations, pairwise inference, and time-delayed statistics, PDIF overcomes the dimensionality barrier while remaining model agnostic and scalable. Validated across biological neuronal network models and various types of nonlinear dynamical systems, PDIF achieves high reconstruction accuracy and robustness to noise, outperforming existing methods. Further supported by application to large-scale electrophysiological recordings, PDIF consistently reconstructs directed, event-based effective connectivity across brain states. These results establish a principled, efficient, and model-agnostic framework for connectivity reconstruction and reveal a mechanism by which pairwise observable statistics encode network structure in the nonlinear systems examined.},
+  arxiv = {2507.02304},
+  html = {https://doi.org/10.34133/research.1465},
+  pdf = {https://spj.science.org/doi/epdf/10.34133/research.1465},
+  code = {https://github.com/NeoNeuron/PDIF},
+  website = {https://kchen513.top/pdif-site/},
+  preview = {pdif_fig1.png},
+  bibtex_show = {true},
+  selected = {true}
+}
+
 @article{wang2026anatomical,
   title = {Anatomical Connectivity Reconstruction of Biological Neuronal Networks Using {{Granger}} Causality},
   author = {Wang, Bo and Chen, Kai and Luo, Shouwei and Xiao, Yanyang and Li, Songting and Zhou, Douglas},
@@ -27,19 +48,6 @@
     abbr = {arXiv},
     primaryClass={q-bio.NC},
     url={https://arxiv.org/abs/2507.02450}, 
-    journal = {arXiv}
-}
-
-@article{chen2025nonlinearnetworkreconstructionpairwise,
-    title={Nonlinear Network Reconstruction by Pairwise Time-delayed Transfer Entropy}, 
-    author={Kai Chen and Zhong-qi K. Tian and Yifei Chen and Songting Li and Douglas Zhou},
-    year={2025},
-    eprint={2507.02304},
-    arxiv={2507.02304},
-    archivePrefix={arXiv},
-    abbr = {arXiv},
-    primaryClass={q-bio.NC},
-    url={https://arxiv.org/abs/2507.02304}, 
     journal = {arXiv}
 }
 
